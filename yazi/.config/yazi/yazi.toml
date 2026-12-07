@@ -1,0 +1,16 @@
+[opener]
+edit = [{ run = 'nvim "$@"', block = true, desc = "Neovim" }]
+video = [{ run = 'haruna "$@"', orphan = true, desc = "Haruna" }]
+image = [{ run = 'gwenview "$@"', orphan = true, desc = "Gwenview" }]
+document = [{ run = 'okular "$@"', orphan = true, desc = "Okular" }]
+archive = [{ run = 'ark "$@"', orphan = true, desc = "Ark" }]
+
+[open]
+prepend_rules = [
+  { mime = "text/*", use = "edit" },
+  { mime = "application/json", use = "edit" },
+  { mime = "video/*", use = "video" },
+  { mime = "image/*", use = "image" },
+  { mime = "application/pdf", use = "document" },
+  { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", use = "archive" },
+]
