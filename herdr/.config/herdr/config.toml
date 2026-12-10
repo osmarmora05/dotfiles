@@ -1,0 +1,84 @@
+onboarding = false
+
+[terminal]
+kitty_graphics = true
+default_shell = "fish"
+
+[keys]
+# Prefix key to enter prefix mode (default: "ctrl+b")
+# Examples: "ctrl+b", "f12", "esc", "-"
+# Action bindings use explicit syntax: "prefix+n" requires the prefix;
+# "ctrl+alt+n" is a direct terminal-mode shortcut.
+# Accepted key syntax: plain keys, ctrl/shift/alt/cmd/super modifiers, and special keys like enter/tab/esc/left/right/up/down.
+# Named punctuation such as minus, comma, ampersand, plus, and backtick is also accepted.
+# Most reliable direct bindings are ctrl+letter, function keys, and explicit modified chords.
+# alt+..., cmd/super, and punctuation-with-modifiers may depend on your terminal/tmux setup.
+# prefix = "ctrl+b"
+
+# Prefix-mode actions
+# help = "prefix+?"
+# settings = "prefix+s"
+settings = "prefix+;"
+# detach = "prefix+q"
+reload_config = "prefix+alt+r"
+# open_notification_target = "prefix+o"
+# workspace_picker = "prefix+w" # navigate mode
+goto = "prefix+s"
+new_workspace = "prefix+w"
+# new_worktree = "prefix+shift+g"
+# open_worktree = ""    # optional, unset by default
+# remove_worktree = ""  # optional, unset by default; opens confirmation
+rename_workspace = "prefix+$"
+close_workspace = "prefix+shift+d"
+# previous_workspace = "" # optional, unset by default
+# next_workspace = ""     # optional, unset by default
+# previous_agent = ""     # optional, unset by default
+# next_agent = ""         # optional, unset by default
+# focus_agent = ""        # optional indexed binding, e.g. "prefix+alt+1..9"
+# new_tab = "prefix+t"
+rename_tab = "prefix+,"
+split_vertical = "prefix+v"
+close_tab = "prefix+shift+x"
+switch_tab = "alt+1..9"
+switch_workspace = "shift+alt+1..9"
+split_horizontal = "prefix+h"
+# close_pane = "prefix+x"
+zoom = "prefix+m"
+resize_mode = "prefix+R"
+# resize_pane_left  = "ctrl+shift+alt+left"
+# resize_pane_down  = "ctrl+shift+alt+down"
+# resize_pane_up    = "ctrl+shift+alt+up"
+# resize_pane_right = "ctrl+shift+alt+right"
+toggle_sidebar = "prefix+b"
+
+# navigate_workspace_up = "atl+shift+k"
+# navigate_workspace_down = "alt+shift+j"
+focus_pane_left = "alt+h"
+focus_pane_down = "alt+j"
+focus_pane_up = "alt+k"
+focus_pane_right = "alt+l"
+
+# navigate_pane_left = "alt+h"
+# navigate_pane_down = "alt+j"
+# navigate_pane_up = "alt+k"
+# navigate_pane_right = "alt+l"
+
+[ui]
+sidebar_width = 17
+window_title = "{hostname}: {workspace}"
+pane_gaps = false
+pane_outer_borders = false
+status_indicators = "symbols"
+hide_tab_bar_when_single_tab = true
+pane_scrollbars = false
+tab_bar_position = "bottom"
+tab_bar_right_separator = "|"
+prompt_new_tab_name = false
+show_agent_labels_on_pane_borders = true
+
+[session]
+resume_agents_on_restore = true
+
+[theme]
+name = "terminal"
+auto_switch = false
