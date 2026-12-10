@@ -10,6 +10,10 @@
       "path": "DankBatteryAlerts",
       "commit": "ec1685daf791c5c9d30fd0f3bd7aeafcb063dddd"
     },
+    "dockerManager": {
+      "repo": "https://github.com/LuckShiba/DmsDockerManager",
+      "commit": "65a705b57639822720893123b5af88142291dde4"
+    },
     "mediaFrame": {
       "repo": "https://codeberg.org/claymorwan/dms-plugins",
       "path": "mediaFrame",

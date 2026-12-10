@@ -18,6 +18,9 @@
     "enabled": true
   },
   "mediaFrame": {
-    "enabled": true
+    "enabled": false
+  },
+  "dockerManager": {
+    "enabled": false
   }
 }
