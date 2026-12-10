@@ -27,7 +27,8 @@ _darcs
 vscode
 p10k
 zsh
-scripts
-nixos
+setup
+etc
+autostart.sh
 fonts
 ^/.*\.md
