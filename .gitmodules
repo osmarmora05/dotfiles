@@ -7,3 +7,6 @@
 [submodule "awesome/.config/awesome/modules/awesome-battery_widget"]
 	path = awesome/.config/awesome/modules/awesome-battery_widget
 	url = https://github.com/Aire-One/awesome-battery_widget
+[submodule "nvim/.config/nvim"]
+	path = nvim/.config/nvim
+	url = https://github.com/osmarmora05/nvim
