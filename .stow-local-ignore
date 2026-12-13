@@ -24,11 +24,13 @@ _darcs
 ^/COPYING
 
 # etc
-vscode
-p10k
-zsh
-setup
-etc
-autostart.sh
-fonts
+^/fonts
+^/p10k
+^/vscode
+^/zsh
+^/nixos
+^/scripts
+^/vscode
+^/etc
+^/autostart.sh
 ^/.*\.md
